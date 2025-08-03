@@ -68,26 +68,28 @@ export function LanguageStats({ repositories, isLoading }: LanguageStatsProps) {
     : languageStats.slice(0, 5);
   const topLanguage = languageStats[0];
 
+  // Perubahan class names untuk loading state
   if (isLoading) {
     return (
-      <Card className={styles.container}>
+      <Card className={styles.languageContainer}>
         <CardHeader>
-          <CardTitle className={styles.title}>
+          <CardTitle className={styles.languageTitle}>
             <Code2 className="h-4 w-4" />
             Languages
           </CardTitle>
         </CardHeader>
-        <CardContent className={styles.loadingContainer}>
+        <CardContent className={styles.languageContent}>
           {[...Array(5)].map((_, i) => (
-            <div key={i} className={styles.loadingItem}>
-              <div className={styles.loadingDot} />
-              <div className={styles.loadingText}>
-                <div
-                  className={`${styles.loadingLine} ${styles.loadingLine1}`}
-                />
-                <div
-                  className={`${styles.loadingLine} ${styles.loadingLine2}`}
-                />
+            <div key={i} className={styles.languageItem}>
+              <div className={styles.languageInfo}>
+                <span className={styles.languageDot} />
+                <div className={styles.languageStats}>
+                  <div className={styles.languageName} />
+                  <div className={styles.languageStats} />
+                </div>
+              </div>
+              <div className={styles.languageProgressBar}>
+                <div className={styles.languageProgressFill} />
               </div>
             </div>
           ))}
@@ -96,45 +98,48 @@ export function LanguageStats({ repositories, isLoading }: LanguageStatsProps) {
     );
   }
 
+  // Perubahan untuk empty state
   if (languageStats.length === 0) {
     return (
-      <Card className={styles.container}>
+      <Card className={styles.languageContainer}>
         <CardHeader>
-          <CardTitle className={styles.title}>
+          <CardTitle className={styles.languageTitle}>
             <Code2 className="h-4 w-4" />
             Languages
           </CardTitle>
         </CardHeader>
-        <CardContent className={styles.emptyState}>
-          <Code2 className={styles.emptyIcon} />
-          <p className={styles.emptyText}>No languages detected</p>
+        <CardContent className={styles.languageContent}>
+          <div className={styles.emptyContent}>
+            <Code2 className={styles.emptyIcon} />
+            <p className={styles.emptyText}>No languages detected</p>
+          </div>
         </CardContent>
       </Card>
     );
   }
 
+  // Perubahan untuk rendering utama
   return (
-    <Card className={styles.container}>
+    <Card className={styles.languageContainer}>
       <CardHeader>
-        <CardTitle className={styles.header}>
-          <div className={styles.title}>
+        <CardTitle className={styles.languageHeader}>
+          <div className={styles.languageTitle}>
             <Code2 className="h-4 w-4" />
             Languages
           </div>
           {topLanguage && (
-            <Badge variant="secondary" className={styles.badge}>
+            <Badge variant="secondary" className={styles.languageBadge}>
               {topLanguage.name} {topLanguage.percentage.toFixed(1)}%
             </Badge>
           )}
         </CardTitle>
       </CardHeader>
 
-      <CardContent className={styles.content}>
-        {/* Language breakdown */}
-        <div className="space-y-3">
+      <CardContent className={styles.languageContent}>
+        <div className={styles.languageContent}>
           {displayedLanguages.map((lang) => (
             <div key={lang.name} className={styles.languageItem}>
-              <div className={styles.languageHeader}>
+              <div className={styles.languageItemHeader}>
                 <div className={styles.languageInfo}>
                   <span className={`${styles.languageDot} ${lang.color}`} />
                   <span className={styles.languageName}>{lang.name}</span>
@@ -145,9 +150,9 @@ export function LanguageStats({ repositories, isLoading }: LanguageStatsProps) {
                 </div>
               </div>
 
-              <div className={styles.progressBar}>
+              <div className={styles.languageProgressBar}>
                 <div
-                  className={`${styles.progressFill} ${lang.color}`}
+                  className={`${styles.languageProgressFill} ${lang.color}`}
                   style={{ width: `${lang.percentage}%` }}
                 />
               </div>
@@ -155,13 +160,12 @@ export function LanguageStats({ repositories, isLoading }: LanguageStatsProps) {
           ))}
         </div>
 
-        {/* Show more/less button */}
         {languageStats.length > 5 && (
           <Button
             variant="ghost"
             size="sm"
             onClick={() => setShowAll(!showAll)}
-            className={styles.showMoreButton}
+            className={styles.languageShowMore}
           >
             {showAll
               ? "Show less"
@@ -169,16 +173,19 @@ export function LanguageStats({ repositories, isLoading }: LanguageStatsProps) {
           </Button>
         )}
 
-        {/* Quick stats */}
-        <div className={styles.statsContainer}>
-          <div className={styles.statsGrid}>
+        <div className={styles.languageStatsContainer}>
+          <div className={styles.languageStatsGrid}>
             <div>
-              <div className={styles.statValue}>{languageStats.length}</div>
-              <div className={styles.statLabel}>Languages</div>
+              <div className={styles.languageStatValue}>
+                {languageStats.length}
+              </div>
+              <div className={styles.languageStatLabel}>Languages</div>
             </div>
             <div>
-              <div className={styles.statValue}>{repositories.length}</div>
-              <div className={styles.statLabel}>Repositories</div>
+              <div className={styles.languageStatValue}>
+                {repositories.length}
+              </div>
+              <div className={styles.languageStatLabel}>Repositories</div>
             </div>
           </div>
         </div>

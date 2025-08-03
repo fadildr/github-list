@@ -98,10 +98,8 @@ export function UserList({ users, isLoading }: UserListProps) {
                   >
                     <ExternalLink className="h-4 w-4" />
                   </Button>
-                  <Link href={`/user/${user.login}`} passHref>
-                    <Button onClick={(e) => e.stopPropagation()}>
-                      View Profile
-                    </Button>
+                  <Link href={`/user/${user.login}`}>
+                    <Button>View Profile</Button>
                   </Link>
                 </div>
               </div>

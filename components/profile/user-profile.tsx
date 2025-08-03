@@ -195,16 +195,12 @@ export function UserProfile({ user }: UserProfileProps) {
         <div className={styles.userStats}>
           <Users className="h-4 w-4" />
           <span>
-            <strong className={styles.statNumber}>
-              {user.followers || 0}{" "}
-            </strong>
+            <strong>{user.followers || 0} </strong>
             followers
           </span>
           <span>·</span>
           <span>
-            <strong className={styles.statNumber}>
-              {user.following || 0}{" "}
-            </strong>
+            <strong>{user.following || 0} </strong>
             following
           </span>
         </div>

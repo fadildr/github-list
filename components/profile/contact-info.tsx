@@ -8,7 +8,6 @@ import {
   Building,
   Calendar,
   Clock,
-  Users,
   GitFork,
   BookOpen,
 } from "lucide-react";
@@ -78,9 +77,7 @@ export function ContactInfo({ user }: ContactInfoProps) {
           {user.location && (
             <div className={styles.contactInfoItem}>
               <MapPin className={styles.contactInfoIcon} />
-              <span className={styles.contactInfoText}>
-                {user.location}
-              </span>
+              <span className={styles.contactInfoText}>{user.location}</span>
             </div>
           )}
 
@@ -150,26 +147,6 @@ export function ContactInfo({ user }: ContactInfoProps) {
               <div className="text-lg font-bold text-gray-900 dark:text-gray-100">
                 {user.public_gists || 0}
               </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Followers/Following */}
-        <div className="pt-3 border-t border-gray-100 dark:border-gray-800">
-          <div className="flex items-center justify-between text-sm">
-            <div className="flex items-center gap-1">
-              <Users className="h-4 w-4 text-gray-500" />
-              <span className="text-gray-700 dark:text-gray-300">Network</span>
-            </div>
-            <div className="text-gray-500">
-              <span className="font-medium text-gray-900 dark:text-gray-100">
-                {user.followers || 0}
-              </span>{" "}
-              followers ·{" "}
-              <span className="font-medium text-gray-900 dark:text-gray-100">
-                {user.following || 0}
-              </span>{" "}
-              following
             </div>
           </div>
         </div>

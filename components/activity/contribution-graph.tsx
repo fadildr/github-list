@@ -285,7 +285,7 @@ export function ContributionGraph({
       </Card>
 
       <Card>
-        <CardContent className={styles.statsCard}>
+        <CardContent className="py-4">
           <div className={styles.statsGrid}>
             <div>
               <div className={styles.statValue}>{totalContributions}</div>

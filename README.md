@@ -45,7 +45,7 @@ A modern, feature-rich React application for exploring GitHub users and their re
 
 - **Frontend Framework**: Next.js 14 (App Router)
 - **Language**: TypeScript
-- **Styling**: Tailwind CSS
+- **Styling**: Tailwind CSS + CSS Modules
 - **UI Components**: shadcn/ui
 - **Icons**: Lucide React
 - **API**: GitHub REST API v3
@@ -64,7 +64,7 @@ A modern, feature-rich React application for exploring GitHub users and their re
 
 ```bash
 # Clone the repository
-git clone https://github.com/fadildr/GitHub-repositories-explorer.git
+git clone https://github.com/fadildr/github-list.git
 cd GitHub-repositories-explorer
 
 # Install dependencies
@@ -72,15 +72,6 @@ npm install
 
 # Start development server
 npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) to see the application.
-
-### Build for Production
-
-```bash
-npm run build
-npm start
 ```
 
 ## 📁 Project Architecture
@@ -331,9 +322,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **🔗 Links:**
 
-- **Live Demo**: [https://git-hub-repositories-explorer-fadildrs-projects.vercel.app/](https://git-hub-repositories-explorer-fadildrs-projects.vercel.app/)
-- **Repository**: [https://github.com/fadildr/GitHub-repositories-explorer](https://github.com/fadildr/GitHub-repositories-explorer)
-- **Issues**: [Report bugs or request features](https://github.com/fadildr/GitHub-repositories-explorer/issues)
+- **Live Demo**: [https://github-list-three.vercel.app/](https://github-list-three.vercel.app/)
+- **Repository**: [https://github.com/fadildr/github-list](https://github.com/fadildr/github-list)
+- **Issues**: [Report bugs or request features](https://github.com/fadildr/github-list/issues)
 
 ---
 
