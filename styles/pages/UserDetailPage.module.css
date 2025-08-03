@@ -1,0 +1,65 @@
+.pageContainer {
+  min-height: 100vh;
+  background-color: #0d1117;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.backButtonContainer {
+  margin-bottom: 1.5rem;
+}
+
+.contentWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.gridContainer {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .gridContainer {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.sidebarColumn {
+  grid-column: span 1;
+}
+
+.mainColumn {
+  grid-column: span 1;
+}
+
+@media (min-width: 1024px) {
+  .sidebarColumn {
+    grid-column: span 1;
+  }
+  
+  .mainColumn {
+    grid-column: span 3;
+  }
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.mainContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}

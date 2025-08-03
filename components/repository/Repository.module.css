@@ -1,0 +1,383 @@
+/* Language Stats Styles */
+.languageContainer {
+  width: 100%;
+}
+
+.languageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.languageTitle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.languageBadge {
+  font-size: 0.75rem;
+}
+
+.languageContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.languageItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.languageItemHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.875rem;
+}
+
+.languageInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.languageDot {
+  height: 0.75rem;
+  width: 0.75rem;
+  border-radius: 50%;
+}
+
+.languageName {
+  font-weight: 500;
+}
+
+.languageStats {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #6b7280;
+}
+
+.languageProgressBar {
+  width: 100%;
+  background-color: #e5e7eb;
+  border-radius: 9999px;
+  height: 0.5rem;
+}
+
+.languageProgressFill {
+  height: 100%;
+  border-radius: 9999px;
+}
+
+.languageShowMore {
+  width: 100%;
+  font-size: 0.875rem;
+}
+
+.languageStatsContainer {
+  padding-top: 0.75rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.languageStatsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  text-align: center;
+}
+
+.languageStatValue {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.languageStatLabel {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* Additional classes for pinned repositories */
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.repositoryCard {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  transition: box-shadow 0.2s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.repositoryCard:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.repositoryContent {
+  padding: 1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.repositoryLink {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.repositoryLink:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.repositoryDescription {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+  flex: 1;
+}
+
+.repositoryNoDescription {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+
+.repositoryForkInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+}
+
+.repositoryStats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.repositoryStatsGroup {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.repositoryStat {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.languageText {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.statText {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.topicsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.homepageLink {
+  margin-top: 0.5rem;
+}
+
+.homepageLink a {
+  font-size: 0.75rem;
+  color: #2563eb;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.homepageLink a:hover {
+  text-decoration: underline;
+}
+
+.scrollableContainer {
+  overflow-x: auto;
+}
+
+.gridContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.loadingContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.skeletonCard {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.skeletonContent {
+  padding: 1rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.skeletonSpace {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.skeletonRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.skeletonDot {
+  width: 1rem;
+  height: 1rem;
+  background-color: #e5e7eb;
+  border-radius: 50%;
+}
+
+.skeletonLine {
+  height: 1rem;
+  background-color: #e5e7eb;
+  border-radius: 0.25rem;
+}
+
+.skeletonLineShort {
+  width: 50%;
+}
+
+.skeletonLineMedium {
+  width: 75%;
+  margin-bottom: 1rem;
+  flex: 1;
+}
+
+.skeletonGroup {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.skeletonBadge {
+  width: 3rem;
+  height: 1.5rem;
+  background-color: #e5e7eb;
+  border-radius: 0.25rem;
+}
+
+.skeletonBadgeSmall {
+  width: 2rem;
+  height: 1.5rem;
+  background-color: #e5e7eb;
+  border-radius: 0.25rem;
+}
+
+.emptyContent {
+  text-align: center;
+  padding: 2rem;
+}
+
+.emptyIcon {
+  height: 3rem;
+  width: 3rem;
+  color: #9ca3af;
+  margin: 0 auto 0.75rem;
+}
+
+.emptyTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.emptyText {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.showMoreContainer {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.showMoreButton {
+  font-size: 0.875rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .repositoryCard {
+    border-color: #374151;
+    background-color: #1f2937;
+  }
+  
+  .repositoryLink {
+    color: #f9fafb;
+  }
+  
+  .repositoryDescription,
+  .repositoryNoDescription {
+    color: #9ca3af;
+  }
+  
+  .skeletonCard {
+    border-color: #374151;
+    background-color: #1f2937;
+  }
+  
+  .skeletonDot,
+  .skeletonLine,
+  .skeletonBadge,
+  .skeletonBadgeSmall {
+    background-color: #374151;
+  }
+}
